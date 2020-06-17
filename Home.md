@@ -1,6 +1,9 @@
 References:
 
 * https://towardsdatascience.com/intuitive-explanation-of-bert-bidirectional-transformers-for-nlp-cdc1efc69c1e
+* https://towardsdatascience.com/simple-bert-using-tensorflow-2-0-132cb19e9b22
+* https://towardsdatascience.com/elmo-embeddings-in-keras-with-tensorflow-hub-7eb6f0145440
+* https://arxiv.org/abs/1810.04805
 
 Refernce for speech rec:
 
