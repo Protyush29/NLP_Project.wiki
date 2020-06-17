@@ -1,4 +1,9 @@
 References:
+
+* https://towardsdatascience.com/intuitive-explanation-of-bert-bidirectional-transformers-for-nlp-cdc1efc69c1e
+
+Refernce for speech rec:
+
 * https://pypi.org/project/SpeechRecognition/
 * CMU Sphinx (works offline)
 * Google Speech Recognition
@@ -8,4 +13,3 @@ References:
 * Houndify API
 * IBM Speech to Text
 * Snowboy Hotword Detection (works offline)
-* https://towardsdatascience.com/intuitive-explanation-of-bert-bidirectional-transformers-for-nlp-cdc1efc69c1e
