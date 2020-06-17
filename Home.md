@@ -8,3 +8,4 @@ References:
 * Houndify API
 * IBM Speech to Text
 * Snowboy Hotword Detection (works offline)
+*https://towardsdatascience.com/intuitive-explanation-of-bert-bidirectional-transformers-for-nlp-cdc1efc69c1e
