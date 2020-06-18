@@ -4,6 +4,7 @@ References:
 * https://towardsdatascience.com/simple-bert-using-tensorflow-2-0-132cb19e9b22
 * https://towardsdatascience.com/elmo-embeddings-in-keras-with-tensorflow-hub-7eb6f0145440
 * https://arxiv.org/abs/1810.04805
+* https://stackabuse.com/text-classification-with-bert-tokenizer-and-tf-2-0-in-python/
 
 Refernce for speech rec:
 
